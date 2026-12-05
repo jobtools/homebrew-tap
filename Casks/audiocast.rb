@@ -1,6 +1,6 @@
 cask "audiocast" do
-  version "1.7.6"
-  sha256 "27eda7750461ef848cfba13719d56c2508b5f6824478e6e9de7bc1e290d8d64b"
+  version "1.7.18"
+  sha256 "e7923321a7474bf7827188575ae19331f0c0152db856c6dcddf90112f3d023c4"
 
   url "https://github.com/jobtools/homebrew-tap/releases/download/audiocast-v#{version}/AudioCast-#{version}.dmg"
   name "AudioCast"
