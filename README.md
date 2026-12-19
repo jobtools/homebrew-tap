@@ -27,6 +27,8 @@ brew install --cask audiocast-driver
   stream macOS system audio to an Android phone over Wi-Fi.
 - **audiocast-driver** — virtual HAL audio device used by AudioCast
   (BlackHole fork).
+- **lazystone** — [LazyStone](https://apps.sskplay.com/lazystone/): a stone
+  that holds the mouse button down on a YouTube video for 2x speed.
 
 ## Formulae
 
