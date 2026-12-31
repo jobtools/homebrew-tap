@@ -1,12 +1,13 @@
 cask "airpair-touch" do
-  version "1.7.13"
-  sha256 "42b4e30265187dd4f9d913f6f8129e9a45187fbc72b6b71a64e20472e7e1dccb"
+  version "1.7.14"
+  sha256 "b1bb86c597ffa97457045d0079c76fe98cc11761ccdc4b6fd8e73deb4c8518ad"
 
   url "https://github.com/jobtools/homebrew-tap/releases/download/airpair-touch-v#{version}/AirPair-Touch-#{version}.dmg"
   name "AirPair Touch"
   desc "Screen mirroring receiver companion that pairs with the Android app"
   homepage "https://apps.sskplay.com/airpair/"
 
+  auto_updates true
   depends_on macos: :sequoia
 
   app "AirPair Touch.app"
