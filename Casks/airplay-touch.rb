@@ -1,6 +1,6 @@
 cask "airplay-touch" do
-  version "1.7.14"
-  sha256 "b1bb86c597ffa97457045d0079c76fe98cc11761ccdc4b6fd8e73deb4c8518ad"
+  version "1.7.15"
+  sha256 "3b60ac9ac1ef8b40aa1d03f84ce06799328c53b994f020145718d8a316722a42"
 
   url "https://github.com/jobtools/homebrew-tap/releases/download/airpair-touch-v#{version}/AirPair-Touch-#{version}.dmg"
   name "AirPair Touch"
