@@ -1,12 +1,13 @@
 cask "audiocast" do
-  version "1.8.12"
-  sha256 "2c8ed1d63c2eecc2018b67bf2203befa26caafcbd77a65496d4a833e08c62287"
+  version "1.8.14"
+  sha256 "9e8cd38142fc934390e8598c3953ae8d014bb8cba6d7806a3dc5886b7de9b9e5"
 
   url "https://github.com/jobtools/homebrew-tap/releases/download/audiocast-v#{version}/AudioCast-#{version}.dmg"
   name "AudioCast"
   desc "Stream macOS system audio to an Android phone over Wi-Fi"
   homepage "https://github.com/jobtools/homebrew-tap"
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "AudioCast Sender.app"
